@@ -1,3 +1,34 @@
+# Agent instructions: Aegis / Meridian (P03, F1 Software Factory)
+
+This file is identical in `AGENTS.md`, `CLAUDE.md` and `GEMINI.md`. Edit `AGENTS.md`, then copy it:
+`cp AGENTS.md CLAUDE.md && cp AGENTS.md GEMINI.md`.
+
+## Read in this order
+1. This file (the architecture guide below the rules is the former `GEMINI.md`).
+2. `HANDOFF.md`: status, how to run/test, decisions, next actions, session log.
+3. `handsoff.md` (detailed progress log, steps 1–n), `docs/adr/README.md`, `docs/autonomy-matrix.md`.
+
+**Priority note (2026-11-26, owner decision):** priority 3, maintenance only. Compliance-heavy; P01 Mahn-Agent,
+ESF and ZAIN LABS come first.
+
+## Owner context
+- Solo developer (Zain). Target market: DACH (Germany, Austria, Switzerland). Code, comments and docs in English.
+- Budget for tools is EUR 0: prefer free and open-source; flag any paid service before adding it.
+- Main dev machine: Lenovo i5-7300U / 16 GB on Linux. No Mac.
+- This repo is project P03 in the ZAIN LABS registry `za136/factory-hq` (`projects.toml`, `HANDOFF.md`,
+  `docs/projects/P03-aegis-meridian.md`). Ecosystem guide with diagrams: `za136/factory-hq` → `docs/guide/README.md`.
+
+## Working rules (all repos)
+- Small, reviewable steps. End each step with: decisions, assumptions, risks, artifacts, next step.
+- Tests with every change; tests stay offline (no real API calls).
+- Ask the owner before anything that sends messages, spends money, deletes data or publishes publicly.
+- Never commit secrets; document variables in `.env.example`.
+- **Before you stop:** update `HANDOFF.md` (Current status, Next actions, Session log) and, if the status changed,
+  the P03 stub in `za136/factory-hq`.
+- Git: `main` stays demo-able; feature branches `feat/*`, `fix/*`; conventional commits.
+
+---
+
 # Aegis / Meridian: Agentic Payments & Banking Platform
 ## AI Agent & Developer Architecture Guide (GEMINI.md)
 
